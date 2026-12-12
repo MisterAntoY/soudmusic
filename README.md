@@ -1,11 +1,15 @@
-# SoudMusic
+# Sound Music
 
-Minimal modular music platform.
+Plataforma digital de descoberta musical (JPNovobrilho).
+
+- **Repositório GitHub:** [https://github.com/MisterAntoY/soudmusic](https://github.com/MisterAntoY/soudmusic)
+- **Documentação da Arquitetura MVP:** [`docs/ACTA_E_ARQUITECTURA_MVP.md`](docs/ACTA_E_ARQUITECTURA_MVP.md)
 
 ## Stack
-- **Backend:** Go (net/http)
-- **Frontend:** Next.js (TypeScript, Tailwind, Inter font)
+- **Backend:** Go (net/http - Monólito Modular)
+- **Frontend:** Next.js (TypeScript, Tailwind)
 
-## Run
+## Execução
 - Backend: `cd backend && go run main.go`
+- Testes: `cd backend && go test -v ./...`
 - Frontend: `cd frontend && npm install && npm run dev`
